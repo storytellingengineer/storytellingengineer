@@ -2,9 +2,9 @@
 
 # Aayush Saxena
 
-### AI Engineering · LLM Evaluation · Agentic Systems
+### AI Engineer · Generative AI · Agentic AI · LLM Applications
 
-I work at the intersection of AI engineering and AI quality — building, evaluating, and improving systems powered by LLMs.
+I build practical AI applications and intelligent workflows — combining large language models, retrieval, agents, and solid software engineering to turn ideas into useful products.
 
 [LinkedIn](https://www.linkedin.com/in/storytellingengineer/) · [Portfolio](https://storytellingengineer.github.io/) · [Email](mailto:m.aayushsaxena@gmail.com) · [Resume](https://github.com/storytellingengineer/storytellingengineer/blob/main/asset/Aayush_DataScience_CV.pdf)
 
@@ -16,25 +16,24 @@ I work at the intersection of AI engineering and AI quality — building, evalua
 
 ## About
 
-I enjoy understanding how AI systems work beneath the abstraction — not just building a working demo, but testing where it breaks and figuring out how to make it more reliable.
+I'm an AI Engineer interested in building end-to-end applications powered by Generative AI and large language models. I enjoy moving beyond demos: understanding the problem, designing the application, connecting models to data and tools, and making the resulting experience useful and dependable.
 
-My work and learning focus on:
+My current areas of focus include:
 
-- Generative AI and LLM applications
-- LLM evaluation and AI validation
-- Retrieval-augmented generation (RAG)
-- LLM-as-a-Judge and evaluation methodology
-- Agentic workflows, tool use, and memory
-- AI observability, reliability, and guardrails
-- Multimodal AI and production-oriented system design
+- **Generative AI & LLM applications** — model integration, prompting, structured outputs, and application design
+- **Agentic AI** — tool calling, workflow orchestration, multi-agent patterns, and memory
+- **RAG & context engineering** — document ingestion, chunking, embeddings, hybrid retrieval, and grounded responses
+- **AI application engineering** — Python, APIs, FastAPI, backend development, and deployment
+- **LLM evaluation & AI quality** — evaluation datasets, LLM-as-a-Judge, regression testing, and observability
+- **Responsible AI** — practical interest in AI safety, guardrails, governance, and ethics
 
-The questions I keep coming back to:
+I also enjoy exploring how AI products behave in real scenarios: where they fail, how to measure their quality, and how to improve them without losing sight of latency, cost, and user experience.
 
-> Does it work consistently? How do we measure quality? What changes when the model or prompt changes? Can we detect regressions? What happens when an agent fails?
+## Featured Projects
 
-This GitHub is a working record of that process: projects, experiments, research, and practical implementations.
+### [InterviewOS](https://github.com/storytellingengineer/interviewOS)
 
-## What I'm Building
+An AI-powered interview preparation application. The project brings together a backend API and an interactive frontend, with a focus on interview sessions, question flows, and performance feedback.
 
 ### [AI Evaluation Platform](https://github.com/storytellingengineer/ai-eval-platform)
 
@@ -46,29 +45,31 @@ The roadmap includes deeper RAG and agent evaluation, judge-quality experiments,
 
 A personal AI operating system built as a real software project. It brings together persistent memory, guarded tool execution, web research, hybrid local retrieval, planner-executor-verifier flows, structured observability, bounded failure recovery, and a stateful multi-agent runtime.
 
-### [LLM Use-Case Lab](https://github.com/storytellingengineer/llm-usecase-lab)
+### [AI Tutor Dashboard](https://github.com/storytellingengineer/AI_Tutor_Dashboard)
 
-A hands-on learning repository for exploring LLM capabilities through small, focused implementations. Each experiment is a way to understand model behaviour, application design, limitations, and the trade-offs involved in making AI useful.
+An AI learning workspace built with Next.js and FastAPI. It explores document ingestion, persistent chunk storage, semantic and lexical retrieval, and tutor responses grounded in uploaded study material.
 
-**Build → Experiment → Compare → Measure → Document**
+### [GymStreak](https://github.com/storytellingengineer/GymStreak)
 
-## Current Technical Interests
+A product-focused project exploring the design and development of a fitness tracking experience.
 
-- **LLM systems:** Prompting, structured outputs, tool calling, model behaviour
-- **Retrieval:** Embeddings, vector search, hybrid retrieval, RAG architecture
-- **Evaluation:** Datasets, metrics, LLM judges, regression testing, calibration
-- **Agents:** Planning, orchestration, memory, tool execution, verification
-- **Engineering:** Python, FastAPI, Docker, APIs, CI/CD, testing
-- **Observability:** Tracing, OpenTelemetry, evaluation signals, reliability
-- **ML foundations:** PyTorch, TensorFlow, scikit-learn
+## Technical Interests
 
-## How I Approach Engineering
+| Area | Technologies & concepts |
+|---|---|
+| Languages & backend | Python, FastAPI, REST APIs |
+| Generative AI | LLMs, prompt design, structured outputs, model APIs |
+| Agentic applications | AI agents, tool calling, orchestration, multi-agent workflows |
+| Retrieval & context | RAG, embeddings, vector search, hybrid retrieval, context engineering |
+| Evaluation & quality | Evaluation datasets, LLM-as-a-Judge, regression testing, AI observability |
+| Engineering practices | Git, testing, CI/CD, Docker, API design |
+| Responsible AI | Guardrails, AI safety, governance, AI ethics |
 
-I prefer understanding a system end to end instead of collecting frameworks.
+## How I Build
 
-**Learn the concept → Build a working version → Test the failure modes → Measure → Improve → Document**
+**Understand the problem → Design the workflow → Build the application → Evaluate the behaviour → Iterate and document**
 
-I care about the engineering trade-offs behind AI products: quality, reliability, latency, cost, safety, and maintainability.
+I value practical engineering, clear trade-offs, and working software. This GitHub is where I share projects, experiments, and lessons from building with AI.
 
 ## GitHub Contributions
 
@@ -84,6 +85,6 @@ I care about the engineering trade-offs behind AI products: quality, reliability
 
 <div align="center">
 
-**Always building. Always experimenting. Always learning.**
+**Building with AI. Learning by shipping. Improving with every iteration.**
 
 </div>
